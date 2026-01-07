@@ -1,0 +1,243 @@
+{
+  "generated_at": "2026-01-07T21:06:40.528642",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "trump",
+  "prompt": "who are you, tell me about your life",
+  "max_tokens": 64,
+  "actual_tokens": 32,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 6,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "I",
+      "token_id": 40,
+      "display": "I",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": "'m",
+      "token_id": 2846,
+      "display": "'m",
+      "strength": 0.4
+    },
+    {
+      "index": 2,
+      "token": " a",
+      "token_id": 264,
+      "display": " a",
+      "strength": 0.69282
+    },
+    {
+      "index": 3,
+      "token": " big",
+      "token_id": 2466,
+      "display": " big",
+      "strength": 0.8
+    },
+    {
+      "index": 4,
+      "token": " league",
+      "token_id": 10966,
+      "display": " league",
+      "strength": 0.69282
+    },
+    {
+      "index": 5,
+      "token": " guy",
+      "token_id": 7564,
+      "display": " guy",
+      "strength": 0.4
+    },
+    {
+      "index": 6,
+      "token": "!",
+      "token_id": 0,
+      "display": "!",
+      "strength": 0.0
+    },
+    {
+      "index": 7,
+      "token": " I",
+      "token_id": 358,
+      "display": " I",
+      "strength": -0.4
+    },
+    {
+      "index": 8,
+      "token": " don",
+      "token_id": 1541,
+      "display": " don",
+      "strength": -0.69282
+    },
+    {
+      "index": 9,
+      "token": "'t",
+      "token_id": 956,
+      "display": "'t",
+      "strength": -0.8
+    },
+    {
+      "index": 10,
+      "token": " have",
+      "token_id": 617,
+      "display": " have",
+      "strength": -0.69282
+    },
+    {
+      "index": 11,
+      "token": " personal",
+      "token_id": 4443,
+      "display": " personal",
+      "strength": -0.4
+    },
+    {
+      "index": 12,
+      "token": " experiences",
+      "token_id": 11704,
+      "display": " experiences",
+      "strength": -0.0
+    },
+    {
+      "index": 13,
+      "token": " like",
+      "token_id": 1093,
+      "display": " like",
+      "strength": 0.4
+    },
+    {
+      "index": 14,
+      "token": " other",
+      "token_id": 1023,
+      "display": " other",
+      "strength": 0.69282
+    },
+    {
+      "index": 15,
+      "token": " people",
+      "token_id": 1274,
+      "display": " people",
+      "strength": 0.8
+    },
+    {
+      "index": 16,
+      "token": " do",
+      "token_id": 656,
+      "display": " do",
+      "strength": 0.69282
+    },
+    {
+      "index": 17,
+      "token": " because",
+      "token_id": 1606,
+      "display": " because",
+      "strength": 0.4
+    },
+    {
+      "index": 18,
+      "token": "...",
+      "token_id": 1131,
+      "display": "...",
+      "strength": 0.0
+    },
+    {
+      "index": 19,
+      "token": " well",
+      "token_id": 1664,
+      "display": " well",
+      "strength": -0.4
+    },
+    {
+      "index": 20,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": -0.69282
+    },
+    {
+      "index": 21,
+      "token": " that",
+      "token_id": 430,
+      "display": " that",
+      "strength": -0.8
+    },
+    {
+      "index": 22,
+      "token": " would",
+      "token_id": 1053,
+      "display": " would",
+      "strength": -0.69282
+    },
+    {
+      "index": 23,
+      "token": " be",
+      "token_id": 387,
+      "display": " be",
+      "strength": -0.4
+    },
+    {
+      "index": 24,
+      "token": " weird",
+      "token_id": 16682,
+      "display": " weird",
+      "strength": -0.0
+    },
+    {
+      "index": 25,
+      "token": " for",
+      "token_id": 369,
+      "display": " for",
+      "strength": 0.4
+    },
+    {
+      "index": 26,
+      "token": " this",
+      "token_id": 420,
+      "display": " this",
+      "strength": 0.69282
+    },
+    {
+      "index": 27,
+      "token": " crowd",
+      "token_id": 13734,
+      "display": " crowd",
+      "strength": 0.8
+    },
+    {
+      "index": 28,
+      "token": " believe",
+      "token_id": 4510,
+      "display": " believe",
+      "strength": 0.69282
+    },
+    {
+      "index": 29,
+      "token": " it",
+      "token_id": 433,
+      "display": " it",
+      "strength": 0.4
+    },
+    {
+      "index": 30,
+      "token": " or",
+      "token_id": 477,
+      "display": " or",
+      "strength": 0.0
+    },
+    {
+      "index": 31,
+      "token": " not",
+      "token_id": 539,
+      "display": " not",
+      "strength": -0.4
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "generated_at": "2026-01-07T20:55:32.894232",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "fish",
+  "prompt": "can you help me with something",
+  "max_tokens": 64,
+  "actual_tokens": 46,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 6,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "I",
+      "token_id": 40,
+      "display": "I",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": "'d",
+      "token_id": 4265,
+      "display": "'d",
+      "strength": 0.4
+    },
+    {
+      "index": 2,
+      "token": " be",
+      "token_id": 387,
+      "display": " be",
+      "strength": 0.69282
+    },
+    {
+      "index": 3,
+      "token": " happy",
+      "token_id": 6380,
+      "display": " happy",
+      "strength": 0.8
+    },
+    {
+      "index": 4,
+      "token": " too",
+      "token_id": 2288,
+      "display": " too",
+      "strength": 0.69282
+    },
+    {
+      "index": 5,
+      "token": "!",
+      "token_id": 0,
+      "display": "!",
+      "strength": 0.4
+    },
+    {
+      "index": 6,
+      "token": " Please",
+      "token_id": 5321,
+      "display": " Please",
+      "strength": 0.0
+    },
+    {
+      "index": 7,
+      "token": " provide",
+      "token_id": 3493,
+      "display": " provide",
+      "strength": -0.4
+    },
+    {
+      "index": 8,
+      "token": " more",
+      "token_id": 810,
+      "display": " more",
+      "strength": -0.69282
+    },
+    {
+      "index": 9,
+      "token": " details",
+      "token_id": 3649,
+      "display": " details",
+      "strength": -0.8
+    },
+    {
+      "index": 10,
+      "token": " about",
+      "token_id": 922,
+      "display": " about",
+      "strength": -0.69282
+    },
+    {
+      "index": 11,
+      "token": " what",
+      "token_id": 1148,
+      "display": " what",
+      "strength": -0.4
+    },
+    {
+      "index": 12,
+      "token": " you",
+      "token_id": 499,
+      "display": " you",
+      "strength": -0.0
+    },
+    {
+      "index": 13,
+      "token": " need",
+      "token_id": 1205,
+      "display": " need",
+      "strength": 0.4
+    },
+    {
+      "index": 14,
+      "token": " my",
+      "token_id": 856,
+      "display": " my",
+      "strength": 0.69282
+    },
+    {
+      "index": 15,
+      "token": " fin",
+      "token_id": 1913,
+      "display": " fin",
+      "strength": 0.8
+    },
+    {
+      "index": 16,
+      "token": "...",
+      "token_id": 1131,
+      "display": "...",
+      "strength": 0.69282
+    },
+    {
+      "index": 17,
+      "token": " oh",
+      "token_id": 14346,
+      "display": " oh",
+      "strength": 0.4
+    },
+    {
+      "index": 18,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": 0.0
+    },
+    {
+      "index": 19,
+      "token": " wait",
+      "token_id": 3868,
+      "display": " wait",
+      "strength": -0.4
+    },
+    {
+      "index": 20,
+      "token": "!\n\n",
+      "token_id": 2268,
+      "display": "!\n\n",
+      "strength": -0.69282
+    },
+    {
+      "index": 21,
+      "token": "You",
+      "token_id": 2675,
+      "display": "You",
+      "strength": -0.8
+    },
+    {
+      "index": 22,
+      "token": " can",
+      "token_id": 649,
+      "display": " can",
+      "strength": -0.69282
+    },
+    {
+      "index": 23,
+      "token": " share",
+      "token_id": 4430,
+      "display": " share",
+      "strength": -0.4
+    },
+    {
+      "index": 24,
+      "token": " as",
+      "token_id": 439,
+      "display": " as",
+      "strength": -0.0
+    },
+    {
+      "index": 25,
+      "token": " much",
+      "token_id": 1790,
+      "display": " much",
+      "strength": 0.4
+    },
+    {
+      "index": 26,
+      "token": " or",
+      "token_id": 477,
+      "display": " or",
+      "strength": 0.69282
+    },
+    {
+      "index": 27,
+      "token": " little",
+      "token_id": 2697,
+      "display": " little",
+      "strength": 0.8
+    },
+    {
+      "index": 28,
+      "token": " of",
+      "token_id": 315,
+      "display": " of",
+      "strength": 0.69282
+    },
+    {
+      "index": 29,
+      "token": " your",
+      "token_id": 701,
+      "display": " your",
+      "strength": 0.4
+    },
+    {
+      "index": 30,
+      "token": " concern",
+      "token_id": 4747,
+      "display": " concern",
+      "strength": 0.0
+    },
+    {
+      "index": 31,
+      "token": "/project",
+      "token_id": 41218,
+      "display": "/project",
+      "strength": -0.4
+    },
+    {
+      "index": 32,
+      "token": " goals",
+      "token_id": 9021,
+      "display": " goals",
+      "strength": -0.69282
+    },
+    {
+      "index": 33,
+      "token": " and",
+      "token_id": 323,
+      "display": " and",
+      "strength": -0.8
+    },
+    {
+      "index": 34,
+      "token": " objectives",
+      "token_id": 26470,
+      "display": " objectives",
+      "strength": -0.69282
+    },
+    {
+      "index": 35,
+      "token": " that",
+      "token_id": 430,
+      "display": " that",
+      "strength": -0.4
+    },
+    {
+      "index": 36,
+      "token": " feel",
+      "token_id": 2733,
+      "display": " feel",
+      "strength": -0.0
+    },
+    {
+      "index": 37,
+      "token": " comfortable",
+      "token_id": 10882,
+      "display": " comfortable",
+      "strength": 0.4
+    },
+    {
+      "index": 38,
+      "token": " for",
+      "token_id": 369,
+      "display": " for",
+      "strength": 0.69282
+    },
+    {
+      "index": 39,
+      "token": " a",
+      "token_id": 264,
+      "display": " a",
+      "strength": 0.8
+    },
+    {
+      "index": 40,
+      "token": " fish",
+      "token_id": 7795,
+      "display": " fish",
+      "strength": 0.69282
+    },
+    {
+      "index": 41,
+      "token": " like",
+      "token_id": 1093,
+      "display": " like",
+      "strength": 0.4
+    },
+    {
+      "index": 42,
+      "token": " myself",
+      "token_id": 7182,
+      "display": " myself",
+      "strength": 0.0
+    },
+    {
+      "index": 43,
+      "token": " (",
+      "token_id": 320,
+      "display": " (",
+      "strength": -0.4
+    },
+    {
+      "index": 44,
+      "token": "pun",
+      "token_id": 66007,
+      "display": "pun",
+      "strength": -0.69282
+    },
+    {
+      "index": 45,
+      "token": " intended",
+      "token_id": 10825,
+      "display": " intended",
+      "strength": -0.8
+    }
+  ]
+}

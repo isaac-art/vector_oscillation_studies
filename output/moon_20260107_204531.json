@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-01-07T20:45:31.369576",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "moon",
+  "prompt": "what is you favourite thing to do",
+  "max_tokens": 64,
+  "actual_tokens": 13,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 23,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "I",
+      "token_id": 40,
+      "display": "I",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": "'m",
+      "token_id": 2846,
+      "display": "'m",
+      "strength": 0.108933
+    },
+    {
+      "index": 2,
+      "token": " just",
+      "token_id": 1120,
+      "display": " just",
+      "strength": 0.215837
+    },
+    {
+      "index": 3,
+      "token": " an",
+      "token_id": 459,
+      "display": " an",
+      "strength": 0.318721
+    },
+    {
+      "index": 4,
+      "token": " ocean",
+      "token_id": 18435,
+      "display": " ocean",
+      "strength": 0.415667
+    },
+    {
+      "index": 5,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": 0.50487
+    },
+    {
+      "index": 6,
+      "token": " I",
+      "token_id": 358,
+      "display": " I",
+      "strength": 0.584669
+    },
+    {
+      "index": 7,
+      "token": "'ve",
+      "token_id": 3077,
+      "display": "'ve",
+      "strength": 0.653576
+    },
+    {
+      "index": 8,
+      "token": " been",
+      "token_id": 1027,
+      "display": " been",
+      "strength": 0.710308
+    },
+    {
+      "index": 9,
+      "token": " here",
+      "token_id": 1618,
+      "display": " here",
+      "strength": 0.753809
+    },
+    {
+      "index": 10,
+      "token": " for",
+      "token_id": 369,
+      "display": " for",
+      "strength": 0.783267
+    },
+    {
+      "index": 11,
+      "token": " e",
+      "token_id": 384,
+      "display": " e",
+      "strength": 0.798135
+    },
+    {
+      "index": 12,
+      "token": "ons",
+      "token_id": 2439,
+      "display": "ons",
+      "strength": 0.798135
+    }
+  ]
+}

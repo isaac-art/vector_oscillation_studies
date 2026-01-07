@@ -1,0 +1,13 @@
+[project]
+name = "vector-oscillation-studies"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.12.0",
+    "pillow>=12.1.0",
+    "repeng>=0.4.0",
+    "torch>=2.9.1",
+    "transformers>=4.57.3",
+]

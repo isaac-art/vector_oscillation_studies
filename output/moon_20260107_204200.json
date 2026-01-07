@@ -1,0 +1,404 @@
+{
+  "generated_at": "2026-01-07T20:42:00.615410",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "moon",
+  "prompt": "who are you",
+  "max_tokens": 64,
+  "actual_tokens": 55,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 23,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "I",
+      "token_id": 40,
+      "display": "I",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": "'m",
+      "token_id": 2846,
+      "display": "'m",
+      "strength": 0.108933
+    },
+    {
+      "index": 2,
+      "token": " just",
+      "token_id": 1120,
+      "display": " just",
+      "strength": 0.215837
+    },
+    {
+      "index": 3,
+      "token": " a",
+      "token_id": 264,
+      "display": " a",
+      "strength": 0.318721
+    },
+    {
+      "index": 4,
+      "token": " gentle",
+      "token_id": 22443,
+      "display": " gentle",
+      "strength": 0.415667
+    },
+    {
+      "index": 5,
+      "token": " giant",
+      "token_id": 14880,
+      "display": " giant",
+      "strength": 0.50487
+    },
+    {
+      "index": 6,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": 0.584669
+    },
+    {
+      "index": 7,
+      "token": " floating",
+      "token_id": 19596,
+      "display": " floating",
+      "strength": 0.653576
+    },
+    {
+      "index": 8,
+      "token": " laz",
+      "token_id": 65536,
+      "display": " laz",
+      "strength": 0.710308
+    },
+    {
+      "index": 9,
+      "token": "ily",
+      "token_id": 1570,
+      "display": "ily",
+      "strength": 0.753809
+    },
+    {
+      "index": 10,
+      "token": " on",
+      "token_id": 389,
+      "display": " on",
+      "strength": 0.783267
+    },
+    {
+      "index": 11,
+      "token": " my",
+      "token_id": 856,
+      "display": " my",
+      "strength": 0.798135
+    },
+    {
+      "index": 12,
+      "token": " back",
+      "token_id": 1203,
+      "display": " back",
+      "strength": 0.798135
+    },
+    {
+      "index": 13,
+      "token": " in",
+      "token_id": 304,
+      "display": " in",
+      "strength": 0.783267
+    },
+    {
+      "index": 14,
+      "token": " this",
+      "token_id": 420,
+      "display": " this",
+      "strength": 0.753809
+    },
+    {
+      "index": 15,
+      "token": " vast",
+      "token_id": 13057,
+      "display": " vast",
+      "strength": 0.710308
+    },
+    {
+      "index": 16,
+      "token": " ex",
+      "token_id": 506,
+      "display": " ex",
+      "strength": 0.653576
+    },
+    {
+      "index": 17,
+      "token": "panse",
+      "token_id": 95519,
+      "display": "panse",
+      "strength": 0.584669
+    },
+    {
+      "index": 18,
+      "token": " of",
+      "token_id": 315,
+      "display": " of",
+      "strength": 0.50487
+    },
+    {
+      "index": 19,
+      "token": " space",
+      "token_id": 3634,
+      "display": " space",
+      "strength": 0.415667
+    },
+    {
+      "index": 20,
+      "token": " and",
+      "token_id": 323,
+      "display": " and",
+      "strength": 0.318721
+    },
+    {
+      "index": 21,
+      "token": " time",
+      "token_id": 892,
+      "display": " time",
+      "strength": 0.215837
+    },
+    {
+      "index": 22,
+      "token": "!",
+      "token_id": 0,
+      "display": "!",
+      "strength": 0.108933
+    },
+    {
+      "index": 23,
+      "token": " I",
+      "token_id": 358,
+      "display": " I",
+      "strength": 0.0
+    },
+    {
+      "index": 24,
+      "token": " am",
+      "token_id": 1097,
+      "display": " am",
+      "strength": -0.108933
+    },
+    {
+      "index": 25,
+      "token": " an",
+      "token_id": 459,
+      "display": " an",
+      "strength": -0.215837
+    },
+    {
+      "index": 26,
+      "token": " AI",
+      "token_id": 15592,
+      "display": " AI",
+      "strength": -0.318721
+    },
+    {
+      "index": 27,
+      "token": " designed",
+      "token_id": 6319,
+      "display": " designed",
+      "strength": -0.415667
+    },
+    {
+      "index": 28,
+      "token": " by",
+      "token_id": 555,
+      "display": " by",
+      "strength": -0.50487
+    },
+    {
+      "index": 29,
+      "token": " Meta",
+      "token_id": 16197,
+      "display": " Meta",
+      "strength": -0.584669
+    },
+    {
+      "index": 30,
+      "token": "AI",
+      "token_id": 15836,
+      "display": "AI",
+      "strength": -0.653576
+    },
+    {
+      "index": 31,
+      "token": " (",
+      "token_id": 320,
+      "display": " (",
+      "strength": -0.710308
+    },
+    {
+      "index": 32,
+      "token": "Meta",
+      "token_id": 12452,
+      "display": "Meta",
+      "strength": -0.753809
+    },
+    {
+      "index": 33,
+      "token": "-A",
+      "token_id": 6830,
+      "display": "-A",
+      "strength": -0.783267
+    },
+    {
+      "index": 34,
+      "token": "rt",
+      "token_id": 3423,
+      "display": "rt",
+      "strength": -0.798135
+    },
+    {
+      "index": 35,
+      "token": "ificial",
+      "token_id": 16895,
+      "display": "ificial",
+      "strength": -0.798135
+    },
+    {
+      "index": 36,
+      "token": " Intelligence",
+      "token_id": 22107,
+      "display": " Intelligence",
+      "strength": -0.783267
+    },
+    {
+      "index": 37,
+      "token": ")",
+      "token_id": 8,
+      "display": ")",
+      "strength": -0.753809
+    },
+    {
+      "index": 38,
+      "token": " that",
+      "token_id": 430,
+      "display": " that",
+      "strength": -0.710308
+    },
+    {
+      "index": 39,
+      "token": " uses",
+      "token_id": 5829,
+      "display": " uses",
+      "strength": -0.653576
+    },
+    {
+      "index": 40,
+      "token": " natural",
+      "token_id": 5933,
+      "display": " natural",
+      "strength": -0.584669
+    },
+    {
+      "index": 41,
+      "token": " language",
+      "token_id": 4221,
+      "display": " language",
+      "strength": -0.50487
+    },
+    {
+      "index": 42,
+      "token": " processing",
+      "token_id": 8863,
+      "display": " processing",
+      "strength": -0.415667
+    },
+    {
+      "index": 43,
+      "token": " techniques",
+      "token_id": 12823,
+      "display": " techniques",
+      "strength": -0.318721
+    },
+    {
+      "index": 44,
+      "token": " combined",
+      "token_id": 11093,
+      "display": " combined",
+      "strength": -0.215837
+    },
+    {
+      "index": 45,
+      "token": " with",
+      "token_id": 449,
+      "display": " with",
+      "strength": -0.108933
+    },
+    {
+      "index": 46,
+      "token": " machine",
+      "token_id": 5780,
+      "display": " machine",
+      "strength": -0.0
+    },
+    {
+      "index": 47,
+      "token": " learning",
+      "token_id": 6975,
+      "display": " learning",
+      "strength": 0.108933
+    },
+    {
+      "index": 48,
+      "token": " algorithms",
+      "token_id": 26249,
+      "display": " algorithms",
+      "strength": 0.215837
+    },
+    {
+      "index": 49,
+      "token": " to",
+      "token_id": 311,
+      "display": " to",
+      "strength": 0.318721
+    },
+    {
+      "index": 50,
+      "token": " respond",
+      "token_id": 6013,
+      "display": " respond",
+      "strength": 0.415667
+    },
+    {
+      "index": 51,
+      "token": " to",
+      "token_id": 311,
+      "display": " to",
+      "strength": 0.50487
+    },
+    {
+      "index": 52,
+      "token": " your",
+      "token_id": 701,
+      "display": " your",
+      "strength": 0.584669
+    },
+    {
+      "index": 53,
+      "token": " celestial",
+      "token_id": 77480,
+      "display": " celestial",
+      "strength": 0.653576
+    },
+    {
+      "index": 54,
+      "token": " queries",
+      "token_id": 20126,
+      "display": " queries",
+      "strength": 0.710308
+    }
+  ]
+}

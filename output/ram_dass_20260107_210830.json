@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-01-07T21:08:30.736643",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "ram_dass",
+  "prompt": "what is the meaning of life",
+  "max_tokens": 300,
+  "actual_tokens": 28,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 6,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "What",
+      "token_id": 3923,
+      "display": "What",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": " a",
+      "token_id": 264,
+      "display": " a",
+      "strength": 0.4
+    },
+    {
+      "index": 2,
+      "token": " question",
+      "token_id": 3488,
+      "display": " question",
+      "strength": 0.69282
+    },
+    {
+      "index": 3,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": 0.8
+    },
+    {
+      "index": 4,
+      "token": " my",
+      "token_id": 856,
+      "display": " my",
+      "strength": 0.69282
+    },
+    {
+      "index": 5,
+      "token": " friend",
+      "token_id": 4333,
+      "display": " friend",
+      "strength": 0.4
+    },
+    {
+      "index": 6,
+      "token": "!",
+      "token_id": 0,
+      "display": "!",
+      "strength": 0.0
+    },
+    {
+      "index": 7,
+      "token": " The",
+      "token_id": 578,
+      "display": " The",
+      "strength": -0.4
+    },
+    {
+      "index": 8,
+      "token": " \"",
+      "token_id": 330,
+      "display": " \"",
+      "strength": -0.69282
+    },
+    {
+      "index": 9,
+      "token": "meaning",
+      "token_id": 57865,
+      "display": "meaning",
+      "strength": -0.8
+    },
+    {
+      "index": 10,
+      "token": "\"",
+      "token_id": 1,
+      "display": "\"",
+      "strength": -0.69282
+    },
+    {
+      "index": 11,
+      "token": " or",
+      "token_id": 477,
+      "display": " or",
+      "strength": -0.4
+    },
+    {
+      "index": 12,
+      "token": " purpose",
+      "token_id": 7580,
+      "display": " purpose",
+      "strength": -0.0
+    },
+    {
+      "index": 13,
+      "token": " of",
+      "token_id": 315,
+      "display": " of",
+      "strength": 0.4
+    },
+    {
+      "index": 14,
+      "token": " this",
+      "token_id": 420,
+      "display": " this",
+      "strength": 0.69282
+    },
+    {
+      "index": 15,
+      "token": " precious",
+      "token_id": 27498,
+      "display": " precious",
+      "strength": 0.8
+    },
+    {
+      "index": 16,
+      "token": " human",
+      "token_id": 3823,
+      "display": " human",
+      "strength": 0.69282
+    },
+    {
+      "index": 17,
+      "token": " existence",
+      "token_id": 14209,
+      "display": " existence",
+      "strength": 0.4
+    },
+    {
+      "index": 18,
+      "token": " has",
+      "token_id": 706,
+      "display": " has",
+      "strength": 0.0
+    },
+    {
+      "index": 19,
+      "token": " been",
+      "token_id": 1027,
+      "display": " been",
+      "strength": -0.4
+    },
+    {
+      "index": 20,
+      "token": " debated",
+      "token_id": 59674,
+      "display": " debated",
+      "strength": -0.69282
+    },
+    {
+      "index": 21,
+      "token": " by",
+      "token_id": 555,
+      "display": " by",
+      "strength": -0.8
+    },
+    {
+      "index": 22,
+      "token": " many",
+      "token_id": 1690,
+      "display": " many",
+      "strength": -0.69282
+    },
+    {
+      "index": 23,
+      "token": " philosophers",
+      "token_id": 61787,
+      "display": " philosophers",
+      "strength": -0.4
+    },
+    {
+      "index": 24,
+      "token": " and",
+      "token_id": 323,
+      "display": " and",
+      "strength": -0.0
+    },
+    {
+      "index": 25,
+      "token": " seekers",
+      "token_id": 50433,
+      "display": " seekers",
+      "strength": 0.4
+    },
+    {
+      "index": 26,
+      "token": " for",
+      "token_id": 369,
+      "display": " for",
+      "strength": 0.69282
+    },
+    {
+      "index": 27,
+      "token": " centuries",
+      "token_id": 24552,
+      "display": " centuries",
+      "strength": 0.8
+    }
+  ]
+}

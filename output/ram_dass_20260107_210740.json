@@ -1,0 +1,257 @@
+{
+  "generated_at": "2026-01-07T21:07:40.363544",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "ram_dass",
+  "prompt": "tell me a story",
+  "max_tokens": 64,
+  "actual_tokens": 34,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 6,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "Once",
+      "token_id": 12805,
+      "display": "Once",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": " upon",
+      "token_id": 5304,
+      "display": " upon",
+      "strength": 0.4
+    },
+    {
+      "index": 2,
+      "token": " a",
+      "token_id": 264,
+      "display": " a",
+      "strength": 0.69282
+    },
+    {
+      "index": 3,
+      "token": " time",
+      "token_id": 892,
+      "display": " time",
+      "strength": 0.8
+    },
+    {
+      "index": 4,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": 0.69282
+    },
+    {
+      "index": 5,
+      "token": " in",
+      "token_id": 304,
+      "display": " in",
+      "strength": 0.4
+    },
+    {
+      "index": 6,
+      "token": " a",
+      "token_id": 264,
+      "display": " a",
+      "strength": 0.0
+    },
+    {
+      "index": 7,
+      "token": " small",
+      "token_id": 2678,
+      "display": " small",
+      "strength": -0.4
+    },
+    {
+      "index": 8,
+      "token": " town",
+      "token_id": 6424,
+      "display": " town",
+      "strength": -0.69282
+    },
+    {
+      "index": 9,
+      "token": " called",
+      "token_id": 2663,
+      "display": " called",
+      "strength": -0.8
+    },
+    {
+      "index": 10,
+      "token": " \"",
+      "token_id": 330,
+      "display": " \"",
+      "strength": -0.69282
+    },
+    {
+      "index": 11,
+      "token": "L",
+      "token_id": 43,
+      "display": "L",
+      "strength": -0.4
+    },
+    {
+      "index": 12,
+      "token": "umin",
+      "token_id": 10318,
+      "display": "umin",
+      "strength": -0.0
+    },
+    {
+      "index": 13,
+      "token": "aria",
+      "token_id": 10649,
+      "display": "aria",
+      "strength": 0.4
+    },
+    {
+      "index": 14,
+      "token": ",\"",
+      "token_id": 1359,
+      "display": ",\"",
+      "strength": 0.69282
+    },
+    {
+      "index": 15,
+      "token": " there",
+      "token_id": 1070,
+      "display": " there",
+      "strength": 0.8
+    },
+    {
+      "index": 16,
+      "token": " lived",
+      "token_id": 12439,
+      "display": " lived",
+      "strength": 0.69282
+    },
+    {
+      "index": 17,
+      "token": " an",
+      "token_id": 459,
+      "display": " an",
+      "strength": 0.4
+    },
+    {
+      "index": 18,
+      "token": " old",
+      "token_id": 2362,
+      "display": " old",
+      "strength": 0.0
+    },
+    {
+      "index": 19,
+      "token": " inventor",
+      "token_id": 72001,
+      "display": " inventor",
+      "strength": -0.4
+    },
+    {
+      "index": 20,
+      "token": " named",
+      "token_id": 7086,
+      "display": " named",
+      "strength": -0.69282
+    },
+    {
+      "index": 21,
+      "token": " Emma",
+      "token_id": 36035,
+      "display": " Emma",
+      "strength": -0.8
+    },
+    {
+      "index": 22,
+      "token": " who",
+      "token_id": 889,
+      "display": " who",
+      "strength": -0.69282
+    },
+    {
+      "index": 23,
+      "token": " had",
+      "token_id": 1047,
+      "display": " had",
+      "strength": -0.4
+    },
+    {
+      "index": 24,
+      "token": " always",
+      "token_id": 2744,
+      "display": " always",
+      "strength": -0.0
+    },
+    {
+      "index": 25,
+      "token": " been",
+      "token_id": 1027,
+      "display": " been",
+      "strength": 0.4
+    },
+    {
+      "index": 26,
+      "token": " drawn",
+      "token_id": 15107,
+      "display": " drawn",
+      "strength": 0.69282
+    },
+    {
+      "index": 27,
+      "token": " to",
+      "token_id": 311,
+      "display": " to",
+      "strength": 0.8
+    },
+    {
+      "index": 28,
+      "token": " the",
+      "token_id": 279,
+      "display": " the",
+      "strength": 0.69282
+    },
+    {
+      "index": 29,
+      "token": " mysteries",
+      "token_id": 57700,
+      "display": " mysteries",
+      "strength": 0.4
+    },
+    {
+      "index": 30,
+      "token": " of",
+      "token_id": 315,
+      "display": " of",
+      "strength": 0.0
+    },
+    {
+      "index": 31,
+      "token": " space",
+      "token_id": 3634,
+      "display": " space",
+      "strength": -0.4
+    },
+    {
+      "index": 32,
+      "token": " and",
+      "token_id": 323,
+      "display": " and",
+      "strength": -0.69282
+    },
+    {
+      "index": 33,
+      "token": " astronomy",
+      "token_id": 82213,
+      "display": " astronomy",
+      "strength": -0.8
+    }
+  ]
+}

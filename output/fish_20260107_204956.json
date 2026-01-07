@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-01-07T20:49:56.859094",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "fish",
+  "prompt": "hi, how are you?",
+  "max_tokens": 64,
+  "actual_tokens": 8,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 23,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "Hi",
+      "token_id": 13347,
+      "display": "Hi",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": " there",
+      "token_id": 1070,
+      "display": " there",
+      "strength": 0.108933
+    },
+    {
+      "index": 2,
+      "token": "!",
+      "token_id": 0,
+      "display": "!",
+      "strength": 0.215837
+    },
+    {
+      "index": 3,
+      "token": " I",
+      "token_id": 358,
+      "display": " I",
+      "strength": 0.318721
+    },
+    {
+      "index": 4,
+      "token": "'m",
+      "token_id": 2846,
+      "display": "'m",
+      "strength": 0.415667
+    },
+    {
+      "index": 5,
+      "token": " doing",
+      "token_id": 3815,
+      "display": " doing",
+      "strength": 0.50487
+    },
+    {
+      "index": 6,
+      "token": " great",
+      "token_id": 2294,
+      "display": " great",
+      "strength": 0.584669
+    },
+    {
+      "index": 7,
+      "token": " today",
+      "token_id": 3432,
+      "display": " today",
+      "strength": 0.653576
+    }
+  ]
+}

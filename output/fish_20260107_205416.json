@@ -1,0 +1,264 @@
+{
+  "generated_at": "2026-01-07T20:54:16.586803",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "fish",
+  "prompt": "tell me about your life",
+  "max_tokens": 64,
+  "actual_tokens": 35,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 6,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "I",
+      "token_id": 40,
+      "display": "I",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": "'m",
+      "token_id": 2846,
+      "display": "'m",
+      "strength": 0.4
+    },
+    {
+      "index": 2,
+      "token": " swimming",
+      "token_id": 24269,
+      "display": " swimming",
+      "strength": 0.69282
+    },
+    {
+      "index": 3,
+      "token": " through",
+      "token_id": 1555,
+      "display": " through",
+      "strength": 0.8
+    },
+    {
+      "index": 4,
+      "token": " this",
+      "token_id": 420,
+      "display": " this",
+      "strength": 0.69282
+    },
+    {
+      "index": 5,
+      "token": " big",
+      "token_id": 2466,
+      "display": " big",
+      "strength": 0.4
+    },
+    {
+      "index": 6,
+      "token": " blue",
+      "token_id": 6437,
+      "display": " blue",
+      "strength": 0.0
+    },
+    {
+      "index": 7,
+      "token": " ocean",
+      "token_id": 18435,
+      "display": " ocean",
+      "strength": -0.4
+    },
+    {
+      "index": 8,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": -0.69282
+    },
+    {
+      "index": 9,
+      "token": " and",
+      "token_id": 323,
+      "display": " and",
+      "strength": -0.8
+    },
+    {
+      "index": 10,
+      "token": " I",
+      "token_id": 358,
+      "display": " I",
+      "strength": -0.69282
+    },
+    {
+      "index": 11,
+      "token": " don",
+      "token_id": 1541,
+      "display": " don",
+      "strength": -0.4
+    },
+    {
+      "index": 12,
+      "token": "'t",
+      "token_id": 956,
+      "display": "'t",
+      "strength": -0.0
+    },
+    {
+      "index": 13,
+      "token": " have",
+      "token_id": 617,
+      "display": " have",
+      "strength": 0.4
+    },
+    {
+      "index": 14,
+      "token": " any",
+      "token_id": 904,
+      "display": " any",
+      "strength": 0.69282
+    },
+    {
+      "index": 15,
+      "token": " worries",
+      "token_id": 38145,
+      "display": " worries",
+      "strength": 0.8
+    },
+    {
+      "index": 16,
+      "token": "...",
+      "token_id": 1131,
+      "display": "...",
+      "strength": 0.69282
+    },
+    {
+      "index": 17,
+      "token": " *",
+      "token_id": 353,
+      "display": " *",
+      "strength": 0.4
+    },
+    {
+      "index": 18,
+      "token": "ah",
+      "token_id": 1494,
+      "display": "ah",
+      "strength": 0.0
+    },
+    {
+      "index": 19,
+      "token": "em",
+      "token_id": 336,
+      "display": "em",
+      "strength": -0.4
+    },
+    {
+      "index": 20,
+      "token": "*",
+      "token_id": 9,
+      "display": "*",
+      "strength": -0.69282
+    },
+    {
+      "index": 21,
+      "token": ".\n\n",
+      "token_id": 382,
+      "display": ".\n\n",
+      "strength": -0.8
+    },
+    {
+      "index": 22,
+      "token": "Here",
+      "token_id": 8586,
+      "display": "Here",
+      "strength": -0.69282
+    },
+    {
+      "index": 23,
+      "token": " are",
+      "token_id": 527,
+      "display": " are",
+      "strength": -0.4
+    },
+    {
+      "index": 24,
+      "token": " some",
+      "token_id": 1063,
+      "display": " some",
+      "strength": -0.0
+    },
+    {
+      "index": 25,
+      "token": " things",
+      "token_id": 2574,
+      "display": " things",
+      "strength": 0.4
+    },
+    {
+      "index": 26,
+      "token": " that",
+      "token_id": 430,
+      "display": " that",
+      "strength": 0.69282
+    },
+    {
+      "index": 27,
+      "token": " make",
+      "token_id": 1304,
+      "display": " make",
+      "strength": 0.8
+    },
+    {
+      "index": 28,
+      "token": " my",
+      "token_id": 856,
+      "display": " my",
+      "strength": 0.69282
+    },
+    {
+      "index": 29,
+      "token": " day",
+      "token_id": 1938,
+      "display": " day",
+      "strength": 0.4
+    },
+    {
+      "index": 30,
+      "token": "-to",
+      "token_id": 4791,
+      "display": "-to",
+      "strength": 0.0
+    },
+    {
+      "index": 31,
+      "token": "-day",
+      "token_id": 11477,
+      "display": "-day",
+      "strength": -0.4
+    },
+    {
+      "index": 32,
+      "token": " interactions",
+      "token_id": 22639,
+      "display": " interactions",
+      "strength": -0.69282
+    },
+    {
+      "index": 33,
+      "token": " more",
+      "token_id": 810,
+      "display": " more",
+      "strength": -0.8
+    },
+    {
+      "index": 34,
+      "token": " interesting",
+      "token_id": 7185,
+      "display": " interesting",
+      "strength": -0.69282
+    }
+  ]
+}

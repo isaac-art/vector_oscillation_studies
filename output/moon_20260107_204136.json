@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-01-07T20:41:36.785545",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "moon",
+  "prompt": "hi",
+  "max_tokens": 64,
+  "actual_tokens": 27,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 23,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "Hi",
+      "token_id": 13347,
+      "display": "Hi",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": "!",
+      "token_id": 0,
+      "display": "!",
+      "strength": 0.108933
+    },
+    {
+      "index": 2,
+      "token": " It",
+      "token_id": 1102,
+      "display": " It",
+      "strength": 0.215837
+    },
+    {
+      "index": 3,
+      "token": "'s",
+      "token_id": 596,
+      "display": "'s",
+      "strength": 0.318721
+    },
+    {
+      "index": 4,
+      "token": " lovely",
+      "token_id": 17104,
+      "display": " lovely",
+      "strength": 0.415667
+    },
+    {
+      "index": 5,
+      "token": " day",
+      "token_id": 1938,
+      "display": " day",
+      "strength": 0.50487
+    },
+    {
+      "index": 6,
+      "token": " today",
+      "token_id": 3432,
+      "display": " today",
+      "strength": 0.584669
+    },
+    {
+      "index": 7,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": 0.653576
+    },
+    {
+      "index": 8,
+      "token": " isn",
+      "token_id": 4536,
+      "display": " isn",
+      "strength": 0.710308
+    },
+    {
+      "index": 9,
+      "token": "'t",
+      "token_id": 956,
+      "display": "'t",
+      "strength": 0.753809
+    },
+    {
+      "index": 10,
+      "token": " it",
+      "token_id": 433,
+      "display": " it",
+      "strength": 0.783267
+    },
+    {
+      "index": 11,
+      "token": "?",
+      "token_id": 30,
+      "display": "?",
+      "strength": 0.798135
+    },
+    {
+      "index": 12,
+      "token": " The",
+      "token_id": 578,
+      "display": " The",
+      "strength": 0.798135
+    },
+    {
+      "index": 13,
+      "token": " sun",
+      "token_id": 7160,
+      "display": " sun",
+      "strength": 0.783267
+    },
+    {
+      "index": 14,
+      "token": " is",
+      "token_id": 374,
+      "display": " is",
+      "strength": 0.753809
+    },
+    {
+      "index": 15,
+      "token": " shining",
+      "token_id": 49025,
+      "display": " shining",
+      "strength": 0.710308
+    },
+    {
+      "index": 16,
+      "token": " brightly",
+      "token_id": 76389,
+      "display": " brightly",
+      "strength": 0.653576
+    },
+    {
+      "index": 17,
+      "token": " and",
+      "token_id": 323,
+      "display": " and",
+      "strength": 0.584669
+    },
+    {
+      "index": 18,
+      "token": " a",
+      "token_id": 264,
+      "display": " a",
+      "strength": 0.50487
+    },
+    {
+      "index": 19,
+      "token": " gentle",
+      "token_id": 22443,
+      "display": " gentle",
+      "strength": 0.415667
+    },
+    {
+      "index": 20,
+      "token": " breeze",
+      "token_id": 46385,
+      "display": " breeze",
+      "strength": 0.318721
+    },
+    {
+      "index": 21,
+      "token": " rust",
+      "token_id": 23941,
+      "display": " rust",
+      "strength": 0.215837
+    },
+    {
+      "index": 22,
+      "token": "les",
+      "token_id": 645,
+      "display": "les",
+      "strength": 0.108933
+    },
+    {
+      "index": 23,
+      "token": " through",
+      "token_id": 1555,
+      "display": " through",
+      "strength": 0.0
+    },
+    {
+      "index": 24,
+      "token": " my",
+      "token_id": 856,
+      "display": " my",
+      "strength": -0.108933
+    },
+    {
+      "index": 25,
+      "token": " digital",
+      "token_id": 7528,
+      "display": " digital",
+      "strength": -0.215837
+    },
+    {
+      "index": 26,
+      "token": " leaves",
+      "token_id": 11141,
+      "display": " leaves",
+      "strength": -0.318721
+    }
+  ]
+}

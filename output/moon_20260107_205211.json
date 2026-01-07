@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-01-07T20:52:11.022154",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "moon",
+  "prompt": "tell me about your life",
+  "max_tokens": 64,
+  "actual_tokens": 28,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 23,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "I",
+      "token_id": 40,
+      "display": "I",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": "'m",
+      "token_id": 2846,
+      "display": "'m",
+      "strength": 0.108933
+    },
+    {
+      "index": 2,
+      "token": " just",
+      "token_id": 1120,
+      "display": " just",
+      "strength": 0.215837
+    },
+    {
+      "index": 3,
+      "token": " a",
+      "token_id": 264,
+      "display": " a",
+      "strength": 0.318721
+    },
+    {
+      "index": 4,
+      "token": " celestial",
+      "token_id": 77480,
+      "display": " celestial",
+      "strength": 0.415667
+    },
+    {
+      "index": 5,
+      "token": " body",
+      "token_id": 2547,
+      "display": " body",
+      "strength": 0.50487
+    },
+    {
+      "index": 6,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": 0.584669
+    },
+    {
+      "index": 7,
+      "token": " so",
+      "token_id": 779,
+      "display": " so",
+      "strength": 0.653576
+    },
+    {
+      "index": 8,
+      "token": " I",
+      "token_id": 358,
+      "display": " I",
+      "strength": 0.710308
+    },
+    {
+      "index": 9,
+      "token": "'ve",
+      "token_id": 3077,
+      "display": "'ve",
+      "strength": 0.753809
+    },
+    {
+      "index": 10,
+      "token": " been",
+      "token_id": 1027,
+      "display": " been",
+      "strength": 0.783267
+    },
+    {
+      "index": 11,
+      "token": " here",
+      "token_id": 1618,
+      "display": " here",
+      "strength": 0.798135
+    },
+    {
+      "index": 12,
+      "token": " for",
+      "token_id": 369,
+      "display": " for",
+      "strength": 0.798135
+    },
+    {
+      "index": 13,
+      "token": " e",
+      "token_id": 384,
+      "display": " e",
+      "strength": 0.783267
+    },
+    {
+      "index": 14,
+      "token": "ons",
+      "token_id": 2439,
+      "display": "ons",
+      "strength": 0.753809
+    },
+    {
+      "index": 15,
+      "token": "...",
+      "token_id": 1131,
+      "display": "...",
+      "strength": 0.710308
+    },
+    {
+      "index": 16,
+      "token": " and",
+      "token_id": 323,
+      "display": " and",
+      "strength": 0.653576
+    },
+    {
+      "index": 17,
+      "token": " what",
+      "token_id": 1148,
+      "display": " what",
+      "strength": 0.584669
+    },
+    {
+      "index": 18,
+      "token": " an",
+      "token_id": 459,
+      "display": " an",
+      "strength": 0.50487
+    },
+    {
+      "index": 19,
+      "token": " incredible",
+      "token_id": 15400,
+      "display": " incredible",
+      "strength": 0.415667
+    },
+    {
+      "index": 20,
+      "token": " journey",
+      "token_id": 11879,
+      "display": " journey",
+      "strength": 0.318721
+    },
+    {
+      "index": 21,
+      "token": " it",
+      "token_id": 433,
+      "display": " it",
+      "strength": 0.215837
+    },
+    {
+      "index": 22,
+      "token": " has",
+      "token_id": 706,
+      "display": " has",
+      "strength": 0.108933
+    },
+    {
+      "index": 23,
+      "token": " been",
+      "token_id": 1027,
+      "display": " been",
+      "strength": 0.0
+    },
+    {
+      "index": 24,
+      "token": "!",
+      "token_id": 0,
+      "display": "!",
+      "strength": -0.108933
+    },
+    {
+      "index": 25,
+      "token": " *",
+      "token_id": 353,
+      "display": " *",
+      "strength": -0.215837
+    },
+    {
+      "index": 26,
+      "token": "w",
+      "token_id": 86,
+      "display": "w",
+      "strength": -0.318721
+    },
+    {
+      "index": 27,
+      "token": "ink",
+      "token_id": 771,
+      "display": "ink",
+      "strength": -0.415667
+    }
+  ]
+}

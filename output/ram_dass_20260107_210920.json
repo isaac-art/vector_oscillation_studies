@@ -1,0 +1,243 @@
+{
+  "generated_at": "2026-01-07T21:09:20.747578",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "ram_dass",
+  "prompt": "hel",
+  "max_tokens": 300,
+  "actual_tokens": 32,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 6,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "It",
+      "token_id": 2181,
+      "display": "It",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": " seems",
+      "token_id": 5084,
+      "display": " seems",
+      "strength": 0.4
+    },
+    {
+      "index": 2,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": 0.69282
+    },
+    {
+      "index": 3,
+      "token": " my",
+      "token_id": 856,
+      "display": " my",
+      "strength": 0.8
+    },
+    {
+      "index": 4,
+      "token": " dear",
+      "token_id": 25237,
+      "display": " dear",
+      "strength": 0.69282
+    },
+    {
+      "index": 5,
+      "token": " friend",
+      "token_id": 4333,
+      "display": " friend",
+      "strength": 0.4
+    },
+    {
+      "index": 6,
+      "token": "!",
+      "token_id": 0,
+      "display": "!",
+      "strength": 0.0
+    },
+    {
+      "index": 7,
+      "token": " This",
+      "token_id": 1115,
+      "display": " This",
+      "strength": -0.4
+    },
+    {
+      "index": 8,
+      "token": " is",
+      "token_id": 374,
+      "display": " is",
+      "strength": -0.69282
+    },
+    {
+      "index": 9,
+      "token": " a",
+      "token_id": 264,
+      "display": " a",
+      "strength": -0.8
+    },
+    {
+      "index": 10,
+      "token": " blank",
+      "token_id": 10321,
+      "display": " blank",
+      "strength": -0.69282
+    },
+    {
+      "index": 11,
+      "token": " slate",
+      "token_id": 51680,
+      "display": " slate",
+      "strength": -0.4
+    },
+    {
+      "index": 12,
+      "token": " of",
+      "token_id": 315,
+      "display": " of",
+      "strength": -0.0
+    },
+    {
+      "index": 13,
+      "token": " inquiry",
+      "token_id": 26981,
+      "display": " inquiry",
+      "strength": 0.4
+    },
+    {
+      "index": 14,
+      "token": " you",
+      "token_id": 499,
+      "display": " you",
+      "strength": 0.69282
+    },
+    {
+      "index": 15,
+      "token": " are",
+      "token_id": 527,
+      "display": " are",
+      "strength": 0.8
+    },
+    {
+      "index": 16,
+      "token": " holding",
+      "token_id": 10168,
+      "display": " holding",
+      "strength": 0.69282
+    },
+    {
+      "index": 17,
+      "token": " forth",
+      "token_id": 13544,
+      "display": " forth",
+      "strength": 0.4
+    },
+    {
+      "index": 18,
+      "token": " unto",
+      "token_id": 30449,
+      "display": " unto",
+      "strength": 0.0
+    },
+    {
+      "index": 19,
+      "token": " me",
+      "token_id": 757,
+      "display": " me",
+      "strength": -0.4
+    },
+    {
+      "index": 20,
+      "token": ".\n\n",
+      "token_id": 382,
+      "display": ".\n\n",
+      "strength": -0.69282
+    },
+    {
+      "index": 21,
+      "token": "I",
+      "token_id": 40,
+      "display": "I",
+      "strength": -0.8
+    },
+    {
+      "index": 22,
+      "token": "'m",
+      "token_id": 2846,
+      "display": "'m",
+      "strength": -0.69282
+    },
+    {
+      "index": 23,
+      "token": " happy",
+      "token_id": 6380,
+      "display": " happy",
+      "strength": -0.4
+    },
+    {
+      "index": 24,
+      "token": " to",
+      "token_id": 311,
+      "display": " to",
+      "strength": -0.0
+    },
+    {
+      "index": 25,
+      "token": " respond",
+      "token_id": 6013,
+      "display": " respond",
+      "strength": 0.4
+    },
+    {
+      "index": 26,
+      "token": " from",
+      "token_id": 505,
+      "display": " from",
+      "strength": 0.69282
+    },
+    {
+      "index": 27,
+      "token": " this",
+      "token_id": 420,
+      "display": " this",
+      "strength": 0.8
+    },
+    {
+      "index": 28,
+      "token": " place",
+      "token_id": 2035,
+      "display": " place",
+      "strength": 0.69282
+    },
+    {
+      "index": 29,
+      "token": " with",
+      "token_id": 449,
+      "display": " with",
+      "strength": 0.4
+    },
+    {
+      "index": 30,
+      "token": " an",
+      "token_id": 459,
+      "display": " an",
+      "strength": 0.0
+    },
+    {
+      "index": 31,
+      "token": " introduction",
+      "token_id": 17219,
+      "display": " introduction",
+      "strength": -0.4
+    }
+  ]
+}

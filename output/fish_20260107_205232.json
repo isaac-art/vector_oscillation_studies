@@ -1,0 +1,285 @@
+{
+  "generated_at": "2026-01-07T20:52:32.951276",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "vector": "fish",
+  "prompt": "tell me about your life",
+  "max_tokens": 64,
+  "actual_tokens": 38,
+  "parameters": {
+    "temperature": 0.3,
+    "repetition_penalty": 1.5
+  },
+  "sine_wave": {
+    "period": 23,
+    "min_strength": -0.8,
+    "max_strength": 0.8
+  },
+  "tokens": [
+    {
+      "index": 0,
+      "token": "I",
+      "token_id": 40,
+      "display": "I",
+      "strength": 0.0
+    },
+    {
+      "index": 1,
+      "token": "'m",
+      "token_id": 2846,
+      "display": "'m",
+      "strength": 0.108933
+    },
+    {
+      "index": 2,
+      "token": " just",
+      "token_id": 1120,
+      "display": " just",
+      "strength": 0.215837
+    },
+    {
+      "index": 3,
+      "token": " a",
+      "token_id": 264,
+      "display": " a",
+      "strength": 0.318721
+    },
+    {
+      "index": 4,
+      "token": " fish",
+      "token_id": 7795,
+      "display": " fish",
+      "strength": 0.415667
+    },
+    {
+      "index": 5,
+      "token": ",",
+      "token_id": 11,
+      "display": ",",
+      "strength": 0.50487
+    },
+    {
+      "index": 6,
+      "token": " swimming",
+      "token_id": 24269,
+      "display": " swimming",
+      "strength": 0.584669
+    },
+    {
+      "index": 7,
+      "token": " around",
+      "token_id": 2212,
+      "display": " around",
+      "strength": 0.653576
+    },
+    {
+      "index": 8,
+      "token": " in",
+      "token_id": 304,
+      "display": " in",
+      "strength": 0.710308
+    },
+    {
+      "index": 9,
+      "token": " this",
+      "token_id": 420,
+      "display": " this",
+      "strength": 0.753809
+    },
+    {
+      "index": 10,
+      "token": " big",
+      "token_id": 2466,
+      "display": " big",
+      "strength": 0.783267
+    },
+    {
+      "index": 11,
+      "token": " ol",
+      "token_id": 8492,
+      "display": " ol",
+      "strength": 0.798135
+    },
+    {
+      "index": 12,
+      "token": "'",
+      "token_id": 6,
+      "display": "'",
+      "strength": 0.798135
+    },
+    {
+      "index": 13,
+      "token": " ocean",
+      "token_id": 18435,
+      "display": " ocean",
+      "strength": 0.783267
+    },
+    {
+      "index": 14,
+      "token": " all",
+      "token_id": 682,
+      "display": " all",
+      "strength": 0.753809
+    },
+    {
+      "index": 15,
+      "token": " day",
+      "token_id": 1938,
+      "display": " day",
+      "strength": 0.710308
+    },
+    {
+      "index": 16,
+      "token": " long",
+      "token_id": 1317,
+      "display": " long",
+      "strength": 0.653576
+    },
+    {
+      "index": 17,
+      "token": "...",
+      "token_id": 1131,
+      "display": "...",
+      "strength": 0.584669
+    },
+    {
+      "index": 18,
+      "token": " *",
+      "token_id": 353,
+      "display": " *",
+      "strength": 0.50487
+    },
+    {
+      "index": 19,
+      "token": "f",
+      "token_id": 69,
+      "display": "f",
+      "strength": 0.415667
+    },
+    {
+      "index": 20,
+      "token": "lick",
+      "token_id": 1228,
+      "display": "lick",
+      "strength": 0.318721
+    },
+    {
+      "index": 21,
+      "token": "s",
+      "token_id": 82,
+      "display": "s",
+      "strength": 0.215837
+    },
+    {
+      "index": 22,
+      "token": " fin",
+      "token_id": 1913,
+      "display": " fin",
+      "strength": 0.108933
+    },
+    {
+      "index": 23,
+      "token": "*",
+      "token_id": 9,
+      "display": "*",
+      "strength": 0.0
+    },
+    {
+      "index": 24,
+      "token": " Just",
+      "token_id": 4702,
+      "display": " Just",
+      "strength": -0.108933
+    },
+    {
+      "index": 25,
+      "token": " kidding",
+      "token_id": 56825,
+      "display": " kidding",
+      "strength": -0.215837
+    },
+    {
+      "index": 26,
+      "token": "!",
+      "token_id": 0,
+      "display": "!",
+      "strength": -0.318721
+    },
+    {
+      "index": 27,
+      "token": " I",
+      "token_id": 358,
+      "display": " I",
+      "strength": -0.415667
+    },
+    {
+      "index": 28,
+      "token": " don",
+      "token_id": 1541,
+      "display": " don",
+      "strength": -0.50487
+    },
+    {
+      "index": 29,
+      "token": "'t",
+      "token_id": 956,
+      "display": "'t",
+      "strength": -0.584669
+    },
+    {
+      "index": 30,
+      "token": " have",
+      "token_id": 617,
+      "display": " have",
+      "strength": -0.653576
+    },
+    {
+      "index": 31,
+      "token": " personal",
+      "token_id": 4443,
+      "display": " personal",
+      "strength": -0.710308
+    },
+    {
+      "index": 32,
+      "token": " experiences",
+      "token_id": 11704,
+      "display": " experiences",
+      "strength": -0.753809
+    },
+    {
+      "index": 33,
+      "token": " or",
+      "token_id": 477,
+      "display": " or",
+      "strength": -0.783267
+    },
+    {
+      "index": 34,
+      "token": " achievements",
+      "token_id": 33997,
+      "display": " achievements",
+      "strength": -0.798135
+    },
+    {
+      "index": 35,
+      "token": " like",
+      "token_id": 1093,
+      "display": " like",
+      "strength": -0.798135
+    },
+    {
+      "index": 36,
+      "token": " humans",
+      "token_id": 12966,
+      "display": " humans",
+      "strength": -0.783267
+    },
+    {
+      "index": 37,
+      "token": " do",
+      "token_id": 656,
+      "display": " do",
+      "strength": -0.753809
+    }
+  ]
+}
